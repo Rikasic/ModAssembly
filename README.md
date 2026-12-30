@@ -29,9 +29,11 @@ ModAssembly is an invitation-only web app for Minecraft Java Edition. We built i
 | Source | Current status |
 | --- | --- |
 | Modrinth | Live catalog search and project details |
-| CurseForge | Adapter tested with sample responses. Live access pending API approval |
+| CurseForge | Manual project links only. Live API access is disabled |
 
-We plan to use the CurseForge API for interactive searches, author credits, project links, supported game versions, file metadata and dependency information. We expect occasional use by three people. Server-side requests and a metadata cache limit repeat calls. The API key will stay on the server.
+Members can enter a project link and a title themselves. ModAssembly records their suggestions and votes without fetching the linked page. Only Modrinth uses the catalog metadata cache.
+
+The CurseForge adapter has been tested with synthetic responses only. We will not save or cache data obtained through the CurseForge API. Before enabling live search, we will review the approved use case and clarify permitted handling of identifiers with Overwolf. See the [CurseForge API terms](https://support.curseforge.com/support/solutions/articles/9000207405-curseforge-3rd-party-api-terms-and-conditions).
 
 The app currently hosts no mod binaries. Future modpack exports will respect author distribution preferences and platform rules. Where third-party downloads are restricted, members will follow links to the original project pages for manual downloads.
 
